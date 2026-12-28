@@ -6,4 +6,4 @@ Pick the version that fits the role:
 - [Software](Saad-Awan-CV-Software.pdf)
 - [Marketing and events](Saad-Awan-CV-Marketing-Events.pdf)
 
-Projects: [uni-sync](https://github.com/saadawan045/uni-sync) · [Krunch ordering website](https://github.com/saadawan045/krunchwebsite)
+Projects: [Hisaab](https://github.com/saadawan045/hisaab) · [uni-sync](https://github.com/saadawan045/uni-sync) · [Krunch ordering website](https://github.com/saadawan045/krunchwebsite)
